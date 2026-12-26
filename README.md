@@ -1,16 +1,23 @@
-## Hi there 👋
+# Merhaba, ben Efe Demirbaş 👋
 
-<!--
-**efedemirbas6765/efedemirbas6765** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Bursa Uludağ Üniversitesi** — Bilgisayar Mühendisliği 1. Sınıf Öğrencisiyim.  
+🤖 Üniversite bünyesinde aktif olarak **Yapay Zeka** proje ekibinde yer alıyorum.  
+💻 Yazılım geliştirme, algoritmalar ve web teknolojileri üzerine kendimi geliştiriyorum.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ İlgilendiğim Teknolojiler ve Diller
+- **Programlama Dilleri:** C, C++, Python, JavaScript
+- **Web Geliştirme:** HTML5, CSS3
+- **Araçlar:** Git, GitHub, VS Code
+
+---
+
+### 🎯 Güncel Hedeflerim
+- Veri yapıları, algoritmalar ve yapay zeka alanlarında projeler geliştirmek.
+
+---
+
+### 📫 İletişim
+- **E-posta:** [demirbas6765@gmail.com](mailto:demirbas6765@gmail.com)
+- **LinkedIn:** [linkedin.com/in/efe-demirbaş-727734443](https://www.linkedin.com/in/efe-demirba%C5%9F-727734443)
